@@ -1,0 +1,36 @@
+# iNiR theming template configuration
+#
+# Templates are rendered by generate_colors_material.py (--render-templates flag).
+# The Python pipeline generates Material You colors AND renders all templates in
+# a single pass, replacing the previous matugen + Python split.
+#
+# Template syntax (compatible with former matugen templates):
+#   {{colors.primary.dark.hex}}            → "#rrggbb" (dark variant)
+#   {{colors.primary.light.hex}}           → "#rrggbb" (light variant)
+#   {{colors.primary.default.hex}}         → current mode variant
+#   {{colors.primary.default.hex_stripped}} → "rrggbb" (no #)
+#   {{colors.primary.dark.rgb}}            → "R, G, B" (decimal triplet)
+#   {{image}}                              → wallpaper path
+#
+# Template manifest: templates.json (declares input/output paths)
+# Active templates (processed on every wallpaper/color change):
+[config.custom_keywords]
+font1 = "Google Sans"
+
+# config_directory/config.toml
+
+[templates.kitty] # First way of adding template
+input_path = '~/.config/matugen/templates/terminals/kitty.conf'
+output_path = '~/.config/kitty/themes/serpantinum.conf'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk-4.0/gtk.css'
+output_path = '~/.config/gtk-4.0/gtk.css'
+
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk-3.0/gtk.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
+
+[templates.flameshot]
+input_path = '~/.config/matugen/templates/flameshot/flameshot.ini'
+output_path = '~/.config/flameshot/flameshot.ini'
