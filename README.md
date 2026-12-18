@@ -7,4 +7,6 @@ Screenshots:
 ![Placeholder](https://files.catbox.moe/46kloe.png)
 
 ## Installer:
-`curl -fsSL https://raw.githubusercontent.com/USERNAME/REPOSITORY/main/install.sh | bash`
+```bash
+curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/install.sh | bash
+```
