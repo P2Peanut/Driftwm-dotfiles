@@ -12,13 +12,14 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 ```
 
 ## Keybinds
-> **Note:** These are only the keybinds added by the installer, edit the driftwm default keybinds in the config file or using driftwm-settings.
+> **Note:** These are only the keybinds added by the installer, edit the driftwm default keybinds in the config file or by using driftwm-settings.
 
 | Shortcut | Action |
 |----------|--------|
 | `Mod+Space` | Open noctalia launcher |
 | `Mod+R` | Refresh theme with matugen |
 | `Print` | Open flameshot |
+| `Mod+L` | Trigger noctalia lock |
 
 ## Necessary prerequisites
 - Driftwm
