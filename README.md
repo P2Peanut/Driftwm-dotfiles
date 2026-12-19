@@ -55,11 +55,8 @@ The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flames
   <img src="https://files.catbox.moe/slizhv.png"/>
 </a> </p>
 <br>
+
+> <p align = "center">Pressing on either the download button or the image copies the install script to your clipboard.</p>
 <p align="center"> <a href="https://copii.vercel.app/?ct=curl%20-fsSL%20https://raw.githubusercontent.com/apolloKapa/monolith/main/monolith/native/strata/get.sh%20|%20sh&tm=blk&lg=">
   <img src="https://github.com/vinceliuice/WhiteSur-gtk-theme/blob/pictures/pictures/download-button.svg"/>
 </a> </p>
-
-
-
-
-[![copy](https://cdn.jsdelivr.net/gh/lalit2005/copii@master/assets/copy.svg)](https://copii.vercel.app/?ct=curl%20-fsSL%20https://raw.githubusercontent.com/apolloKapa/monolith/main/monolith/native/strata/get.sh%20|%20sh&tm=blk&lg=)
