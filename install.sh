@@ -23,6 +23,14 @@ for config in "$REPO_DIR/config/"*; do
     cp -r "$config/." "$destination/"
 done
 
+# Install .local contents
+if [ -d "$REPO_DIR/local" ]; then
+    echo "Installing local state files..."
+    mkdir -p "$HOME/.local"
+    cp -r "$REPO_DIR/local/." "$HOME/.local/"
+fi
+
+
 echo ""
 echo "Installation complete!"
 echo "Enjoy your new rice!"
