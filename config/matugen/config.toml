@@ -21,7 +21,7 @@ font1 = "Google Sans"
 
 [templates.kitty] # First way of adding template
 input_path = '~/.config/matugen/templates/terminals/kitty.conf'
-output_path = '~/.config/kitty/themes/serpantinum.conf'
+output_path = '~/.config/kitty/themes/matugen.conf'
 
 [templates.gtk4]
 input_path = '~/.config/matugen/templates/gtk-4.0/gtk.css'

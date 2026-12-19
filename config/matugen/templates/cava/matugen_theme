@@ -1,9 +1,9 @@
 [color]
-foreground = '{{colors.primary.default.hex}}'
+foreground = '{{colors.secondary.default.hex}}'
 
 gradient = 0
 gradient_color_1 = '{{colors.primary.default.hex}}'
-gradient_color_2 = '{{colors.primary.default.hex}}'
+gradient_color_2 = '{{colors.secondary.default.hex}}'
 
 horizontal_gradient = 0
 horizontal_gradient_color_1 = '#a8b134'
