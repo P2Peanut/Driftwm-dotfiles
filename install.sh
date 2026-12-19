@@ -11,6 +11,13 @@ echo "       DRIFTWM DOTFILES"
 echo "================================"
 echo ""
 
+# Install .local contents
+if [ -d "$REPO_DIR/local" ]; then
+    echo "Installing local state files..."
+    mkdir -p "$HOME/.local"
+    cp -r "$REPO_DIR/local/." "$HOME/.local/"
+fi
+
 for config in "$REPO_DIR/config/"*; do
     [ -d "$config" ] || continue
 
@@ -22,13 +29,6 @@ for config in "$REPO_DIR/config/"*; do
     mkdir -p "$destination"
     cp -r "$config/." "$destination/"
 done
-
-# Install .local contents
-if [ -d "$REPO_DIR/local" ]; then
-    echo "Installing local state files..."
-    mkdir -p "$HOME/.local"
-    cp -r "$REPO_DIR/local/." "$HOME/.local/"
-fi
 
 #Install wallpapers
 if [ -d "$REPO_DIR/wallpapers" ]; then
