@@ -32,10 +32,14 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 - Gtk4
 - Cava
 
-## Notes
-The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flameshot config directories. If you do not use one of these, remove them from matugen's config file. The matugen theming keybind is set in driftwm's config, it uses noctalia's current wallpaper, and will not work with the current driftwm wallpaper. There is no flameshot config directory provided in this repository because it is simple and goes unchanged throughout using the dotfiles.
+## <p align = "center"><ins>Important notes</ins></p>
+The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flameshot config directories. If you do not use one of these, <ins>remove them from matugen's config file</ins>. The matugen theming keybind is set in driftwm's config, it uses noctalia's current wallpaper, and <ins>will not work with the current driftwm wallpaper</ins>. There is no flameshot config directory provided in this repository because it is simple and goes unchanged throughout using the dotfiles.
+<br>
+<br>
+<br>
+<br>
 
-## Recommended stuff
+## <p align = "center"><i>Recommended stuff</i></p>
 <p align="center"> <a href="https://github.com/Scrimas/MacOS-Like">
   <img src="https://github.com/Scrimas/MacOS-Like/blob/main/screenshots/social-preview.jpg"/>
 </a> </p>
