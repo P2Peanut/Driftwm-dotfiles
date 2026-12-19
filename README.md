@@ -20,14 +20,20 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 | `Mod+R` | Refresh theme with matugen |
 | `Print` | Open flameshot |
 
-## Prerequisites
+## Necessary prerequisites
 - Driftwm
 - Noctalia
 - Matugen
+
+## Optional prerequisites
+- Kitty
 - Flameshot
+- Gtk3
+- Gtk4
+- Cava
 
 ## Notes
-The current matugen config assumes there are kitty, gtk3, gtk4, and flameshot config directories. If you do not use one of these, remove them from matugen's config file. The matugen theming keybind is set in driftwm's config, it uses noctalia's current wallpaper, and will not work with the current driftwm wallpaper.
+The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flameshot config directories. If you do not use one of these, remove them from matugen's config file. The matugen theming keybind is set in driftwm's config, it uses noctalia's current wallpaper, and will not work with the current driftwm wallpaper.
 
 ## Recommended stuff
 <p align="center"> <a href="https://github.com/Scrimas/MacOS-Like">
