@@ -1,0 +1,13 @@
+[color]
+foreground = '{{colors.primary.default.hex}}'
+
+gradient = 0
+gradient_color_1 = '{{colors.primary.default.hex}}'
+gradient_color_2 = '{{colors.primary.default.hex}}'
+
+horizontal_gradient = 0
+horizontal_gradient_color_1 = '#a8b134'
+horizontal_gradient_color_2 = '#c5ce4f'
+horizontal_gradient_color_3 = '#3d4200'
+horizontal_gradient_color_4 = '#c5ce4f'
+horizontal_gradient_color_5 = '#a8b134'
