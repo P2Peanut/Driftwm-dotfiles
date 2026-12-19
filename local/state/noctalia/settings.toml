@@ -258,7 +258,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "cava" ]
+    builtin_ids = []
     community_ids = [ "rofi" ]
 
 [wallpaper]
