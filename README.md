@@ -41,6 +41,7 @@ The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flames
 <br>
 
 ## <p align = "center"><i>Recommended stuff</i></p>
+# <p align = "center"><b>MacOS-Like icons</b></p>
 <p align="center"> <a href="https://github.com/Scrimas/MacOS-Like">
   <img src="https://github.com/Scrimas/MacOS-Like/blob/main/screenshots/social-preview.jpg"/>
 </a> </p>
@@ -50,13 +51,12 @@ The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flames
 </a> </p>
 <br>
 
-# <p align = "center"><b>Strata file manager</b></p>
+# <p align = "center"><b>Strata file manager (from Monolith)</b></p>
 <p align="center"> <a href="https://copii.vercel.app/?ct=curl%20-fsSL%20https://raw.githubusercontent.com/apolloKapa/monolith/main/monolith/native/strata/get.sh%20|%20sh&tm=blk&lg=">
   <img src="https://files.catbox.moe/slizhv.png"/>
 </a> </p>
-<br>
 
-> <p align = "center">Pressing on either the download button or the image copies the install script to your clipboard.</p>
+<p align = "center"><small>Pressing on either the download button or the image copies the install script for just strata to your clipboard.</small></p>
 <p align="center"> <a href="https://copii.vercel.app/?ct=curl%20-fsSL%20https://raw.githubusercontent.com/apolloKapa/monolith/main/monolith/native/strata/get.sh%20|%20sh&tm=blk&lg=">
   <img src="https://github.com/vinceliuice/WhiteSur-gtk-theme/blob/pictures/pictures/download-button.svg"/>
 </a> </p>
