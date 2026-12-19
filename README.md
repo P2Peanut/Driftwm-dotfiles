@@ -52,7 +52,7 @@ The current matugen config assumes there are kitty, gtk3, gtk4, cava, and flames
 </a> </p>
 <br>
 
-# <p align = "center"><b>Strata file manager (from Monolith)</b></p>
+# <p align = "center"><i>Strata file manager (from Monolith)</i></p>
 
 <p align="center"> <a href="https://copii.vercel.app/?ct=curl%20-fsSL%20https://raw.githubusercontent.com/apolloKapa/monolith/main/monolith/native/strata/get.sh%20|%20sh&tm=blk&lg=">
   <img src="https://files.catbox.moe/slizhv.png"/>
