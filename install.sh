@@ -30,6 +30,17 @@ if [ -d "$REPO_DIR/local" ]; then
     cp -r "$REPO_DIR/local/." "$HOME/.local/"
 fi
 
+#Install wallpapers
+if [ -d "$REPO_DIR/wallpapers" ]; then
+    echo "Installing wallpapers..."
+
+    WALLPAPER_DIR="$HOME/Pictures/Wallpapers"
+
+    mkdir -p "$WALLPAPER_DIR"
+    cp -r "$REPO_DIR/wallpapers/." "$WALLPAPER_DIR/"
+
+    echo "Wallpapers installed!"
+fi
 
 echo ""
 echo "Installation complete!"
