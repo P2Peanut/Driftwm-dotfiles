@@ -33,6 +33,17 @@ fi
 #Wait for local files to install
 sleep 1
 
+# Restart Noctalia
+echo "Restarting Noctalia..."
+
+pkill -x noctalia || true
+
+sleep 1
+
+noctalia --daemon
+
+echo "Noctalia restarted!"
+
 #Install config files
 for config in "$REPO_DIR/config/"*; do
     [ -d "$config" ] || continue
