@@ -94,6 +94,25 @@ reserve_space = false
 shadow = false
 show_instance_count = false
 
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = false
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    locked_timeout = 20.0
+    timeout = 0.0
+
 [location]
 address = "Chula Vista"
 
@@ -267,16 +286,16 @@ edge_smoothness = 0.0
 transition = [ "disc", "honeycomb", "stripes" ]
 
     [wallpaper.default]
-    path = "/home/diballar/Pictures/Wallpapers/13977478.jpg"
+    path = "/home/diballar/Pictures/Wallpapers/ddg_3_1791666187319082002.jpg"
 
     [wallpaper.last]
-    path = "/home/diballar/Pictures/Wallpapers/13977478.jpg"
+    path = "/home/diballar/Pictures/Wallpapers/ddg_3_1791666187319082002.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/diballar/Pictures/Wallpapers/13977478.jpg"
+    path = "/home/diballar/Pictures/Wallpapers/ddg_3_1791666187319082002.jpg"
 
     [wallpaper.monitors.HDMI-A-2]
-    path = "/home/diballar/Pictures/Wallpapers/13977478.jpg"
+    path = "/home/diballar/Pictures/Wallpapers/ddg_3_1791666187319082002.jpg"
 
     [[wallpaper.favorite]]
     palette_source = "wallpaper"
