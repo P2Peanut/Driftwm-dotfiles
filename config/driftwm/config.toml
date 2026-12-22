@@ -71,9 +71,9 @@ anchors = []
 
 [navigation.bookmarks]
 3 = [1750.0, -1750.0]
-1 = [-1750.0, 1750.0]
-4 = [-1750.0, -1750.0]
 2 = [1750.0, 1750.0]
+4 = [-1750.0, -1750.0]
+1 = [-1750.0, 1750.0]
 
 [navigation.edge_pan]
 zone = 100.0
@@ -153,13 +153,13 @@ XF86MonBrightnessUp = "spawn brightnessctl set +5%"
 "mod+ctrl+shift+q" = "quit"
 "mod+ctrl+up" = "pan-viewport up"
 "mod+down" = "center-nearest down"
-"mod+e" = "toggle-cursor-pan"
 "mod+equal" = "zoom-in"
 "mod+f" = "toggle-fullscreen"
 "mod+l" = "exec noctalia msg session lock"
 "mod+left" = "center-nearest left"
 "mod+m" = "fit-window"
 "mod+minus" = "zoom-out"
+"mod+period" = "exec bemoji -t"
 "mod+q" = "close-window"
 "mod+r" = 'exec matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0'
 "mod+return" = "spawn kitty"
