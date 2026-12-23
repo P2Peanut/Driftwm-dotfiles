@@ -2,7 +2,8 @@
 set -e
 
 REPO_URL="https://github.com/P2Peanut/Driftwm-dotfiles.git"
-REPO_DIR="$(mktemp -d)"
+mkdir -p ~/Downloads
+REPO_DIR="$(mktemp -d "$HOME/Downloads/dotfiles.XXXXXX")"
 
 git clone --depth 1 "$REPO_URL" "$REPO_DIR"
 
@@ -94,4 +95,6 @@ matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
 
 echo ""
 echo "Installation complete!"
-echo "Enjoy your new rice!"
+echo "Cleaning up.... Enjoy your new rice!"
+
+trap 'rm -rf "$REPO_DIR"' EXIT
