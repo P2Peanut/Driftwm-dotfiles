@@ -25,7 +25,7 @@ fi
 
 #Install .local contents
 if [ -d "$REPO_DIR/local" ]; then
-    echo "Installing local state files..."
+    echo "Installing local files..."
     mkdir -p "$HOME/.local"
     cp -r "$REPO_DIR/local/." "$HOME/.local/"
 fi
