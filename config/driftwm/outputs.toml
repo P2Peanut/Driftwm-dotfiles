@@ -1,0 +1,18 @@
+
+
+#Add monitor configurations here so they stay after updates.
+
+#For every needed output/monitor, add another [[outputs]]
+#and describe the output below that line.
+
+#For example,
+
+#[[outputs]]
+#name = "DP-1"
+#mode = "preferred"
+#position = "auto"
+
+#[[outputs]]
+#name = "HDMI-A-1"
+#mode = "preferred"
+#position = "auto"

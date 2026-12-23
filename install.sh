@@ -51,11 +51,36 @@ for config in "$REPO_DIR/config/"*; do
     name="$(basename "$config")"
     destination="$HOME/.config/$name"
 
+    if [ "$name" = "driftwm" ]; then
+        continue
+    fi
+
     echo "Installing $name..."
 
     mkdir -p "$destination"
     cp -r "$config/." "$destination/"
 done
+
+DRIFTWM_DIR="$HOME/.config/driftwm"
+
+mkdir -p "$DRIFTWM_DIR"
+
+for file in config/driftwm/*; do
+    filename=$(basename "$file")
+
+    if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
+        continue
+    fi
+
+    cp "$file" "$DRIFTWM_DIR/"
+done
+
+cat "$HOME/.config/driftwm/config.toml" \
+    "$HOME/.config/driftwm/outputs.toml" \
+    > "$HOME/.config/driftwm/config.tmp"
+
+mv "$HOME/.config/driftwm/config.tmp" \
+   "$HOME/.config/driftwm/config.toml"
 
 echo "Applying theme"
 matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
