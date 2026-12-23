@@ -11,6 +11,137 @@
 curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/install.sh | bash
 ```
 
+## File structure
+```text
+.
+├── config/
+│   ├── driftwm/
+│   │   ├── config.toml
+│   │   └── outputs.toml
+│   └── matugen/
+├── local/
+│   ├── state/
+│   │   ├── noctalia/
+│   │   │   ├── settings.toml
+├── wallpapers/
+├── install.sh
+└── README.md
+```
+
+## What the installer does
+<details>
+<summary>Install wallpapers</summary>
+
+```bash
+if [ -d "$REPO_DIR/wallpapers" ]; then
+    echo "Installing wallpapers..."
+
+    WALLPAPER_DIR="$HOME/Pictures/Wallpapers"
+
+    mkdir -p "$WALLPAPER_DIR"
+    cp -r "$REPO_DIR/wallpapers/." "$WALLPAPER_DIR/"
+
+    echo "Wallpapers installed!"
+fi
+```
+
+</details>
+
+<details>
+<summary>Install .local/state contents</summary>
+
+```bash
+if [ -d "$REPO_DIR/local" ]; then
+    echo "Installing local state files..."
+    mkdir -p "$HOME/.local"
+    cp -r "$REPO_DIR/local/." "$HOME/.local/"
+fi
+```
+
+</details>
+
+<details>
+<summary>Restart Noctalia</summary>
+
+```bash
+pkill -x noctalia || true
+
+sleep 1
+
+noctalia --daemon
+```
+
+</details>
+
+<details>
+<summary>Install main config files</summary>
+
+```bash
+for config in "$REPO_DIR/config/"*; do
+    [ -d "$config" ] || continue
+
+    name="$(basename "$config")"
+    destination="$HOME/.config/$name"
+
+    if [ "$name" = "driftwm" ]; then
+        continue
+    fi
+
+    echo "Installing $name..."
+
+    mkdir -p "$destination"
+    cp -r "$config/." "$destination/"
+done
+```
+
+</details>
+
+<details>
+<summary>Install driftwm config files</summary>
+
+```bash
+DRIFTWM_DIR="$HOME/.config/driftwm"
+
+mkdir -p "$DRIFTWM_DIR"
+
+for file in config/driftwm/*; do
+    filename=$(basename "$file")
+
+    if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
+        continue
+    fi
+
+    cp "$file" "$DRIFTWM_DIR/"
+done
+```
+
+</details>
+
+<details>
+<summary>Combine driftwm config files for permanent changes</summary>
+
+```bash
+cat "$HOME/.config/driftwm/config.toml" \
+    "$HOME/.config/driftwm/outputs.toml" \
+    > "$HOME/.config/driftwm/config.tmp"
+
+mv "$HOME/.config/driftwm/config.tmp" \
+   "$HOME/.config/driftwm/config.toml"
+```
+> **Note:** The outputs.toml file is only meant for changes within the outputs category of driftwm configuration, so monitors and other displays.
+
+</details>
+
+<details>
+<summary>Refresh matugen theme</summary>
+
+```bash
+matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
+```
+
+</details>
+
+
 ## Keybinds
 > **Note:** These are only the keybinds added by the installer, edit the driftwm default keybinds in the config file or by using driftwm-settings.
 
