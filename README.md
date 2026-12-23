@@ -18,11 +18,19 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 │   ├── driftwm/
 │   │   ├── config.toml
 │   │   └── outputs.toml
-│   └── matugen/
+│   ├── matugen/
+|   |   ├── templates/
+│   │   └── config.toml
+│   ├── cava/
+|   |   ├── themes/
+│   │   └── config
+│   ├── kitty/
+|   |   ├── themes/
+│   │   └── kitty.conf
 ├── local/
 │   ├── state/
 │   │   ├── noctalia/
-│   │   │   ├── settings.toml
+│   │   │   └── settings.toml
 ├── wallpapers/
 ├── install.sh
 └── README.md
