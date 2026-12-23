@@ -1,9 +1,10 @@
-
 #!/usr/bin/env bash
-
 set -e
 
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_URL="https://github.com/P2Peanut/Driftwm-dotfiles.git"
+REPO_DIR="$(mktemp -d)"
+
+git clone --depth 1 "$REPO_URL" "$REPO_DIR"
 
 echo ""
 echo "================================"
