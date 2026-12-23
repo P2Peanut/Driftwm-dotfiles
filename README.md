@@ -31,6 +31,11 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 │   ├── state/
 │   │   ├── noctalia/
 │   │   │   └── settings.toml
+│   ├── share/
+|   │   ├── icons/
+|   |   │   ├── Moga-Black/
+|   |   │   ├── MacOS-Like-Dark/
+|   |   │   └── MacOS-Like-Light/
 ├── wallpapers/
 ├── install.sh
 └── README.md
