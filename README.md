@@ -159,6 +159,7 @@ matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
 | `Mod+R` | Refresh theme with matugen |
 | `Print` | Open flameshot |
 | `Mod+L` | Trigger noctalia lock |
+| `Mod+.` | Open bemoji |
 
 ## Necessary prerequisites
 - Driftwm
