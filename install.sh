@@ -72,7 +72,7 @@ DRIFTWM_DIR="$HOME/.config/driftwm"
 
 mkdir -p "$DRIFTWM_DIR"
 
-for file in config/driftwm/*; do
+for file in "$REPO_DIR/config/driftwm"*; do
     filename=$(basename "$file")
 
     if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
