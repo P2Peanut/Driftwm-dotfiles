@@ -12,6 +12,12 @@ echo "       DRIFTWM DOTFILES"
 echo "================================"
 echo ""
 
+echo "REPO_DIR: $REPO_DIR"
+echo "Contents:"
+ls -la "$REPO_DIR"
+echo "Config:"
+ls -la "$REPO_DIR/config"
+
 #Install wallpapers
 if [ -d "$REPO_DIR/wallpapers" ]; then
     echo "Installing wallpapers..."
