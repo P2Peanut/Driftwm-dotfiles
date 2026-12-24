@@ -5,6 +5,7 @@ REPO_URL="https://github.com/P2Peanut/Driftwm-dotfiles.git"
 mkdir -p ~/Downloads
 REPO_DIR="$(mktemp -d "$HOME/Downloads/dotfiles.XXXXXX")"
 
+echo "Cloning the repo..."
 git clone --depth 1 "$REPO_URL" "$REPO_DIR"
 
 echo ""
@@ -12,12 +13,6 @@ echo "================================"
 echo "       DRIFTWM DOTFILES"
 echo "================================"
 echo ""
-
-echo "REPO_DIR: $REPO_DIR"
-echo "Contents:"
-ls -la "$REPO_DIR"
-echo "Config:"
-ls -la "$REPO_DIR/config"
 
 #Install wallpapers
 if [ -d "$REPO_DIR/wallpapers" ]; then
@@ -50,8 +45,6 @@ sleep 1
 
 noctalia --daemon
 
-echo "Noctalia restarted!"
-
 #Install config files
 for config in "$REPO_DIR/config/"*; do
     [ -d "$config" ] || continue
@@ -73,9 +66,9 @@ DRIFTWM_DIR="$HOME/.config/driftwm"
 
 mkdir -p "$DRIFTWM_DIR"
 
+echo "Installing driftwm..."
 for file in "$REPO_DIR/config/driftwm/"*; do
     filename=$(basename "$file")
-    echo "$filename"
     if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
         continue
     fi
@@ -83,15 +76,16 @@ for file in "$REPO_DIR/config/driftwm/"*; do
     cp -r "$file" "$DRIFTWM_DIR/"
 done
 
+echo "Merging driftwm .toml files..."
 cat "$HOME/.config/driftwm/original.toml" \
     "$HOME/.config/driftwm/outputs.toml" \
     > "$HOME/.config/driftwm/config.toml"
 
-echo "Applying theme"
+echo "Applying theme..."
 matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
 
 echo ""
 echo "Installation complete!"
-echo "Cleaning up.... Enjoy your new rice!"
+echo "Cleaning up..."
 
 trap 'rm -rf "$REPO_DIR"' EXIT
