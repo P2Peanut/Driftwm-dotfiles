@@ -80,7 +80,7 @@ for file in "$REPO_DIR/config/driftwm"*; do
         continue
     fi
 
-    cp "$file" "$DRIFTWM_DIR/"
+    cp -r "$file" "$DRIFTWM_DIR/"
 done
 
 cat "$HOME/.config/driftwm/config.toml" \
