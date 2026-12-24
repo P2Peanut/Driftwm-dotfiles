@@ -1,0 +1,187 @@
+# driftwm configuration
+# Managed by driftwm-settings
+
+mod_key = "super"
+focus_follows_mouse = true
+window_placement = "center"
+focus_placement = "center"
+autostart = ["noctalia"]
+
+[session]
+suspend_on_close = false
+restore_windows = false
+restore_camera = false
+restore_bookmarks = false
+
+[snap]
+enabled = true
+gap = 12.0
+outer_gap = 0.0
+distance = 24.0
+break_force = 32.0
+corners = false
+centers = false
+
+[decorations]
+default_mode = "none"
+bg_color = "#303030"
+fg_color = "#FFFFFF"
+corner_radius = 10
+border_width = 0
+border_color = "#303030"
+border_color_focused = "#303030"
+opacity = 1.0
+opacity_focused = 1.0
+blur = true
+shadow = true
+title_bar_height = 22
+font = "Adwaita Sans"
+font_size = 11
+font_weight = "medium"
+title_align = "center"
+
+[effects]
+blur_radius = 2
+blur_strength = 1.1
+animate_blur_fps = 20
+animation_speed = 0.5
+animation_scale = 0.95
+
+[background]
+type = "none"
+mirror_tile = false
+cache_shader = false
+transparent_shader = false
+cache_budget_mb = 128
+animate_fps = 0
+path = "~/Pictures/Wallpapers/ddg_3_1791666187319082002.jpg"
+
+[navigation]
+camera_speed = 0.3
+auto_navigate_on_close = false
+auto_navigate_on_click = false
+nudge_step = 20
+resize_step = 20
+pan_step = 100.0
+trackpad_speed = 1.5
+mouse_speed = 1.0
+drift = 0.5
+touch_speed = 1.0
+anchors = []
+
+[navigation.bookmarks]
+3 = [1750.0, -1750.0]
+2 = [1750.0, 1750.0]
+4 = [-1750.0, -1750.0]
+1 = [-1750.0, 1750.0]
+
+[navigation.edge_pan]
+zone = 100.0
+speed_min = 4.0
+speed_max = 10.0
+cursor_pan = false
+cursor_zone = 20.0
+latency_ms = 120
+
+[zoom]
+step = 1.1
+fit_padding = 80.0
+reset_on_new_window = true
+reset_on_activation = true
+interact_min = 0.0
+trackpad_speed = 1.0
+mouse_speed = 1.0
+touch_speed = 1.0
+
+[input.keyboard]
+layout = "us"
+repeat_rate = 25
+repeat_delay = 200
+layout_independent = true
+num_lock = true
+caps_lock = false
+remember_layout_per_window = false
+
+[input.trackpad]
+tap_to_click = true
+natural_scroll = true
+tap_and_drag = true
+accel_speed = 0.0
+accel_profile = "adaptive"
+click_method = "none"
+disable_while_typing = true
+enable = true
+disable_on_external_mouse = false
+
+[input.mouse]
+accel_speed = 0.0
+accel_profile = "flat"
+natural_scroll = false
+left_handed = false
+
+[cursor]
+theme = "Moga-Black"
+size = 24
+inactive_opacity = 0.5
+
+[keybindings]
+Print = "spawn flameshot gui"
+XF86AudioLowerVolume = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+XF86AudioMute = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+XF86AudioNext = "spawn playerctl next"
+XF86AudioPlay = "spawn playerctl play-pause"
+XF86AudioPrev = "spawn playerctl previous"
+XF86AudioRaiseVolume = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"
+XF86MonBrightnessDown = "spawn brightnessctl set 5%-"
+XF86MonBrightnessUp = "spawn brightnessctl set +5%"
+"alt+shift+tab" = "cycle-windows backward"
+"alt+tab" = "cycle-windows forward"
+"mod+0" = "zoom-reset"
+"mod+1" = "go-to-bookmark 1"
+"mod+2" = "go-to-bookmark 2"
+"mod+3" = "go-to-bookmark 3"
+"mod+4" = "go-to-bookmark 4"
+"mod+a" = "home-toggle"
+"mod+alt+down" = "send-to-output down"
+"mod+alt+left" = "send-to-output left"
+"mod+alt+right" = "send-to-output right"
+"mod+alt+up" = "send-to-output up"
+"mod+c" = "center-window"
+"mod+ctrl+down" = "pan-viewport down"
+"mod+ctrl+left" = "pan-viewport left"
+"mod+ctrl+right" = "pan-viewport right"
+"mod+ctrl+shift+q" = "quit"
+"mod+ctrl+up" = "pan-viewport up"
+"mod+down" = "center-nearest down"
+"mod+equal" = "zoom-in"
+"mod+f" = "toggle-fullscreen"
+"mod+l" = "exec noctalia msg session lock"
+"mod+left" = "center-nearest left"
+"mod+m" = "fit-window"
+"mod+minus" = "zoom-out"
+"mod+period" = "exec bemoji -t"
+"mod+q" = "close-window"
+"mod+r" = 'exec matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0'
+"mod+return" = "spawn kitty"
+"mod+right" = "center-nearest right"
+"mod+shift+1" = "set-bookmark 1"
+"mod+shift+2" = "set-bookmark 2"
+"mod+shift+3" = "set-bookmark 3"
+"mod+shift+4" = "set-bookmark 4"
+"mod+shift+down" = "nudge-window down"
+"mod+shift+left" = "nudge-window left"
+"mod+shift+m" = "fit-window-snapped"
+"mod+shift+right" = "nudge-window right"
+"mod+shift+up" = "nudge-window up"
+"mod+shift+w" = "zoom-to-fit-snapped"
+"mod+space" = "spawn sh -c 'noctalia msg panel-toggle launcher'"
+"mod+t" = "toggle-pin-to-screen"
+"mod+up" = "center-nearest up"
+"mod+w" = "zoom-to-fit"
+"mod+x" = "focus-center"
+"mod+z" = "zoom-reset"
+"shift+Print" = 'spawn grim -g "$(slurp -d)" - | wl-copy'
+
+[xwayland]
+enabled = true
+path = "xwayland-satellite"

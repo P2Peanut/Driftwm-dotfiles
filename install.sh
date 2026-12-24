@@ -73,9 +73,9 @@ DRIFTWM_DIR="$HOME/.config/driftwm"
 
 mkdir -p "$DRIFTWM_DIR"
 
-for file in "$REPO_DIR/config/driftwm"*; do
+for file in "$REPO_DIR/config/driftwm/"*; do
     filename=$(basename "$file")
-
+    echo "$filename"
     if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
         continue
     fi
@@ -83,12 +83,9 @@ for file in "$REPO_DIR/config/driftwm"*; do
     cp -r "$file" "$DRIFTWM_DIR/"
 done
 
-cat "$HOME/.config/driftwm/config.toml" \
+cat "$HOME/.config/driftwm/original.toml" \
     "$HOME/.config/driftwm/outputs.toml" \
-    > "$HOME/.config/driftwm/config.tmp"
-
-mv "$HOME/.config/driftwm/config.tmp" \
-   "$HOME/.config/driftwm/config.toml"
+    > "$HOME/.config/driftwm/config.toml"
 
 echo "Applying theme"
 matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
