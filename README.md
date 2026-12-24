@@ -17,6 +17,7 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 ├── config/
 │   ├── driftwm/
 │   │   ├── config.toml
+│   │   ├── original.toml
 │   │   └── outputs.toml
 │   ├── matugen/
 |   |   ├── templates/
@@ -42,6 +43,20 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 ```
 
 ## What the installer does
+<details>
+<summary>Clone the repository</summary>
+
+```bash
+REPO_URL="https://github.com/P2Peanut/Driftwm-dotfiles.git"
+mkdir -p ~/Downloads
+REPO_DIR="$(mktemp -d "$HOME/Downloads/dotfiles.XXXXXX")"
+
+echo "Cloning the repo..."
+git clone --depth 1 "$REPO_URL" "$REPO_DIR"
+```
+
+</details>
+
 <details>
 <summary>Install wallpapers</summary>
 
@@ -117,29 +132,27 @@ DRIFTWM_DIR="$HOME/.config/driftwm"
 
 mkdir -p "$DRIFTWM_DIR"
 
-for file in config/driftwm/*; do
+echo "Installing driftwm..."
+for file in "$REPO_DIR/config/driftwm/"*; do
     filename=$(basename "$file")
-
     if [ "$filename" = "outputs.toml" ] && [ -f "$DRIFTWM_DIR/outputs.toml" ]; then
         continue
     fi
 
-    cp "$file" "$DRIFTWM_DIR/"
+    cp -r "$file" "$DRIFTWM_DIR/"
 done
 ```
 
 </details>
 
 <details>
-<summary>Combine driftwm config files for permanent changes</summary>
+<summary>Merge driftwm config files for permanent changes</summary>
 
 ```bash
-cat "$HOME/.config/driftwm/config.toml" \
+echo "Merging driftwm .toml files..."
+cat "$HOME/.config/driftwm/original.toml" \
     "$HOME/.config/driftwm/outputs.toml" \
-    > "$HOME/.config/driftwm/config.tmp"
-
-mv "$HOME/.config/driftwm/config.tmp" \
-   "$HOME/.config/driftwm/config.toml"
+    > "$HOME/.config/driftwm/config.toml"
 ```
 > **Note:** The outputs.toml file is only meant for changes within the outputs category of driftwm configuration, so monitors and other displays.
 
@@ -149,7 +162,19 @@ mv "$HOME/.config/driftwm/config.tmp" \
 <summary>Refresh matugen theme</summary>
 
 ```bash
+echo "Applying theme..."
 matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
+```
+
+</details>
+
+<details>
+<summary>Remove temporary repository</summary>
+
+```bash
+echo "Cleaning up..."
+
+trap 'rm -rf "$REPO_DIR"' EXIT
 ```
 
 </details>
@@ -170,6 +195,7 @@ matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
 - Driftwm
 - Noctalia
 - Matugen
+- Awww
 
 ## Optional prerequisites
 - Kitty
