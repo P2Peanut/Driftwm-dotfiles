@@ -81,6 +81,9 @@ cat "$HOME/.config/driftwm/original.toml" \
     "$HOME/.config/driftwm/outputs.toml" \
     > "$HOME/.config/driftwm/config.toml"
 
+#Wait for noctalia to load its wallpaper
+sleep 2
+
 echo "Applying theme..."
 matugen image "$(noctalia msg wallpaper-get)" --source-color-index 0
 
