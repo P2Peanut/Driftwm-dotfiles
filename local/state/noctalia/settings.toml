@@ -259,9 +259,7 @@ password_style = "random"
     borders = false
     clipboard_placement = "attached"
     clipboard_position = "top_center"
-    control_center_position = "top_center"
     open_near_click_launcher = false
-    polkit_placement = "attached"
     polkit_position = "top_center"
     session_placement = "floating"
     session_position = "top_center"
@@ -320,6 +318,7 @@ glyph = "north-star"
 
 [widget.tray]
 capsule = false
+peek = true
 
 [widget.workspaces]
 scroll_repeat = "steps"
