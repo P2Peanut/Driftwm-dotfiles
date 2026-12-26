@@ -25,6 +25,8 @@ curl -fsSL https://raw.githubusercontent.com/P2Peanut/Driftwm-dotfiles/main/inst
 │   ├── cava/
 |   |   ├── themes/
 │   │   └── config
+│   ├── fuzzel/
+│   │   └── fuzzel.ini
 │   ├── kitty/
 |   |   ├── themes/
 │   │   └── kitty.conf
