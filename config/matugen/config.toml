@@ -38,3 +38,8 @@ output_path = '~/.config/flameshot/flameshot.ini'
 [templates.cava]
 input_path = '~/.config/matugen/templates/cava/matugen_theme'
 output_path = '~/.config/cava/themes/matugen_theme'
+
+[templates.fuzzel]
+input_path = '~/.config/matugen/templates/fuzzel/fuzzel.ini'
+output_path = '~/.config/fuzzel/fuzzel.ini'
+
