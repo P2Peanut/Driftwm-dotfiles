@@ -39,7 +39,7 @@ sleep 1
 # Restart Noctalia
 echo "Restarting Noctalia..."
 
-pkill -x noctalia || true
+pkill noctalia || true
 
 sleep 1
 
