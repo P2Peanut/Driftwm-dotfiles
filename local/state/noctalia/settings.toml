@@ -272,10 +272,10 @@ mode = "dark"
 pure_black_dark = true
 shell_mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = []
+    builtin_ids = [ "luciole" ]
     community_ids = [ "rofi" ]
 
 [wallpaper]
